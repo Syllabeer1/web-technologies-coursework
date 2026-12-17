@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<head>
+
+<body>
+
+<meta charset="utf8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Example program</title>
+<style>
+
+.table-container {
+    width: 90%;
+    margin: 20px auto;
+    overflow-x: auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+table {
+    border: 1px solid green;
+    border-collapse: collapse;
+    background-color: rgb(236, 134, 93);
+    min-width: 100%;
+
+}
+
+html {
+    color: rgb(0, 0, 0);
+}
+
+td {
+    padding: 0.5em;
+    border: 1px solid black;
+}
+
+thead {
+    background-color: #333;
+    color: #fff;
+}
+
+tfoot {
+    background-color: #eee;
+    font-weight: bold;
+}
+tr:nth-child(even) {
+    background-color: salmon;
+
+}
+tbody tr:hover {
+    background-color: maroon;
+}
+   
+</style>
+</head>
+<body>
+    
+    <h1>Hi!</h1>
+
+<div class = "table-container">
+    <table>
+        <thead>
+            <tr>
+                <td>Namn</td>
+                <td>Plats</td>
+                <td>Skill</td>
+            </tr>
+            </thead>
+        <tbody>
+            <tr>
+                <td>Kasper Friberg</td>
+                <td>Kasper Friberg</td>
+                <td>Kasper Friberg</td>
+            </tr>
+            <tr>
+                <td>Rekylen</td>
+                <td>Malmaberg</td>
+                <td>Högasten</td>
+            </tr>
+            <tr>
+                <td>44</td>
+                <td>44</td>
+                <td>44</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr><td colspan="3">Antalet medelemmar: 3st</td></tr>
+
+        </tfoot>
+</div>
+</fieldset>
+
+
+</table>
+
+<p>
+    
+</p>
+<fieldset>
+    <legend>A login form</legend>
+    <form>
+
+    <p>
+        <label for="acronym">Användare:</label><br>
+        <input type="text" id="acronym" placeholder="Skriv din användare!">
+    </p>
+
+    <p>
+        <label for="password">Lösenord:</label><br>
+        <input type="password" id="password" name="password" placeholder="Skriv ditt lösenord!">
+    </p>
+
+    <p>
+        <input type="submit" value="Login">
+        <input type="submit" value="Reset">
+
+    </p>
+
+    </form>
+</fieldset>
+
+
+
+
+
+
+    
+</body>
+
+
+
+
+
+
+
+<script>
+    console.log("Hi from example")
+</script>
+</html>
