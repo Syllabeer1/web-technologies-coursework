@@ -1,0 +1,38 @@
+:root {
+  /* Pilsner Urquell inspired theme */
+
+  --color-bg-dark: #003D24;
+  --color-bg-header: #005832;
+
+  --color-bg-light: #003D24;
+  --color-bg-cream: #003D24;
+  --color-bg-3colum: #005832; 
+
+  --color-border: #C8A951;
+  --color-border-dark: #005832;
+
+
+  --color-text-dark: #ffffff;
+  --color-text-light: #f7f3f3;
+  --color-text-3colum: #005832;
+
+  --color-text-hover: #C8A951;
+
+  --color-accent: #C8A951;
+  --color-accent-dark: #A88632;
+
+  /* Footer */
+  --color-footer-bg: #003D24;
+  --color-footer-column: #fdf6d8;
+  --color-footer-border: #C8A951;
+  --color-footer-bottom: #A88632;
+  --color-footer-text: #1f5b3a;
+
+  /* Shadows */
+  --color-shadow: rgba(0, 0, 0, 0.15);
+  --color-shadow-strong: rgba(0, 0, 0, 0.25);
+
+  /* Common dimensions */
+  --radius: 8px;
+  --content-gap: 1rem;
+}

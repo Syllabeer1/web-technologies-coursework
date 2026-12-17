@@ -1,0 +1,45 @@
+[   
+    {
+    "akronym": "KAFR",
+    "firstname": "Kasper",
+    "lastname": "Friberg",
+    "courses": ["webtec", "node", "vlinux"]
+
+    },
+    {
+    "akronym": "SHO",
+    "firstname": "Stacey",
+    "lastname": "Holden",
+    "courses": ["webtec", "node", "vlinux"]
+
+
+    },
+    {
+    "akronym": "JST",
+    "firstname": "John",
+    "lastname": "Steiner",
+    "courses": ["lärare"]
+
+
+    },
+    {
+    "akronym": "UFR",
+    "firstname": "Ulf",
+    "lastname": "Friberg",
+    "courses": ["lärare"]
+
+
+    },
+    {
+    "akronym": "MFR",
+    "firstname": "Maiden",
+    "lastname": "Friberg",
+    "courses": ["Katt"]
+
+
+    }
+
+
+
+
+]

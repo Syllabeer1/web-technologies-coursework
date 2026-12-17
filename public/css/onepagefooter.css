@@ -1,0 +1,82 @@
+.sitefooter {
+  border-top: 3px solid var(--color-footer-border);
+
+  background-color: var(--color-footer-bg);
+  color: var(--color-text-light);
+
+  padding: 1.5rem 1rem;
+  font-family: Arial, sans-serif;
+}
+
+/* Triptych */
+
+.footer-triptych {
+  display: flex;
+  justify-content: space-between;
+
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Footer columns */
+
+.footer-column {
+  flex: 1;
+
+  background-color: var(--color-footer-column);
+
+  padding: 1rem;
+  border-radius: var(--radius);
+}
+
+.footer-column h2 {
+  margin: 0 0 0.5rem;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.footer-column ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-column ul li a {
+  color: var(--color-text-light);
+  text-decoration: none;
+
+  transition:
+    color 0.3s ease,
+    text-decoration 0.3s ease;
+}
+
+.footer-column ul li a:hover,
+.footer-column ul li a:focus {
+  color: var(--color-text-hover);
+  text-decoration: underline;
+}
+
+/* Footer bottom */
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.85rem;
+
+  border-top: 1px solid var(--color-footer-bottom);
+
+  padding-top: 0.5rem;
+}
+
+.sitefooter {
+  color: var(--color-footer-text);
+}
+
+/* Footer responsive */
+
+@media (max-width: 800px) {
+  .footer-triptych {
+    flex-direction: column;
+  }
+}

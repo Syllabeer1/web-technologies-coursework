@@ -1,0 +1,66 @@
+.box {
+    height: 200px;
+    width: 200px;
+    background-color: maroon;
+    position: absolute;
+    top: 100px;
+    left: 500px;
+
+}
+
+.selected {
+    outline: 10px solid black;
+
+}
+
+.animateSize {
+    transition: width 1s, height 1s;
+    height: 2px;
+    width: 2px;
+
+}
+
+.circle {
+    border-radius: 50%;
+}
+
+.red {
+    background-color: red;
+
+}
+
+.maroon {
+background-color: maroon;
+
+}
+
+
+.orange {
+    background-color: orange;
+
+}
+
+.yellow {
+    background-color: yellow
+
+}
+
+.green {
+    background-color: green
+
+}
+
+.blue {
+    background-color: blue
+
+}
+
+.indigo {
+    background-color: indigo
+
+}
+
+.violet {
+    background-color: violet
+
+}

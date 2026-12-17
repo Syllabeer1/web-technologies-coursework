@@ -1,0 +1,32 @@
+/**
+ * Use flexbox container for layout.
+ */
+.wrap {
+  display: flex;    /* Enables Flexbox layout */
+  flex-wrap: wrap;  /* Allows items to wrap onto the next line if needed */
+  gap: 1rem;        /* Adds spacing between child elements */
+}
+
+.main {
+  flex: 3;          /* Allocates 3 parts of available space to the main area */
+}
+
+.aside {
+  flex: 1;          /* Allocates 1 part of available space to the aside */
+}
+
+/**
+ * Add colors for visibility of the areas.
+ */
+.wrap {
+  background-color: #702f2f; /* Maroon*/
+  padding: 1rem;               /* Adds padding around the container */
+}
+
+.main {
+  background-color: #fffdfd; /* White  */
+}
+
+.aside {
+  background-color: #e00b0b; /* Pale Lavender */
+}

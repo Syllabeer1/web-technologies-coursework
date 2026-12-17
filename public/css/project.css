@@ -1,0 +1,521 @@
+@import url("onepagenormalize.css");
+
+@import url("onepageheader.css");
+@import url("onepagefooter.css");
+@import url("onepagewrap.css");
+@import url("onepagefigure.css");
+@import url("onepagearticle.css");
+
+@import url("onepageresponsive-design.css");
+@import url("onepageresponsive-3cols.css");
+@import url("onepageresponsive-navbar.css");
+@import url("menu.css");
+@import url("dom.css");
+
+
+
+
+:root {
+
+  --color-bg-dark: #000000;
+  --color-bg-header: #020949;
+
+  --color-bg-light: #010635;
+  --color-bg-cream: #C8A951;
+  --color-bg-3colum: #010635; 
+
+  --color-border: navajowhite;
+  --color-border-dark: #005832;
+
+
+  --color-text-dark: #000000;
+  --color-text-light: #FFFDF5;
+  --color-text-3colum: #131d79;
+
+  --color-text-hover: #C8A951;
+
+  --color-accent: #C8A951;
+  --color-accent-dark: #A88632;
+
+  
+  --color-footer-bg: #09003d;
+  --color-footer-column: navajowhite;
+  --color-footer-border: navajowhite;
+  --color-footer-bottom: navajowhite;
+  --color-footer-text: #000000;
+
+ 
+  --color-shadow: rgba(0, 0, 0, 0.15);
+  --color-shadow-strong: rgba(0, 0, 0, 0.25);
+
+  
+  --radius: 8px;
+  --content-gap: 1rem;
+}
+
+.background-home {
+
+    background-image: url("../img/alpsbann.avif");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 350px;
+  color: white;
+
+}
+
+
+.background {
+ 
+
+  background-image: url("../img/alpsbann.avif");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 100vh;
+  color: white;
+  font-size: 20pt;
+}
+
+.splash {
+  background-image: url("../img/crossing.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 100vh;
+  color: white;
+  font-size: 20pt;
+}
+
+
+.table-container {
+    width: 90%;
+    margin: 20px auto;
+    overflow-x: auto;
+    border: 1px solid #8b3a3a;
+    border-radius: 8px;
+}
+
+caption {
+    background-color: #c98621;
+    color: white;
+}
+
+select {
+    width: 4%;
+    margin: 20px auto;
+    border-radius: 5px;
+    border: 2px solid #8b3a3a;
+    display: block;
+}
+
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #8b3a3a;
+  padding: 8px;
+  color: white
+}
+
+tr:nth-child(even){background-color: #333333;}
+
+tr:nth-child(odd){background-color: #262626;}
+
+tr:hover {background-color: #2f047e;}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #4f07d4;
+  color: white;
+}
+
+.winner {
+    background-color: gold;
+    animation: blink 1s infinite;
+    color: black;
+}
+
+.selected {
+    outline: 10px solid gold;
+    color: gold
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.5;
+    }
+}
+
+#game {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.elephant {
+  display: block;
+  object-fit: contain;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow {
+    position: Fixed;
+    top: -40px;
+    width: 12px;
+    height: 30px;
+    background-color: #ff4444;
+    animation: fall 3s linear forwards;
+
+}
+
+
+.arrow::before {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: -9px;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 15px solid #ff4444;
+}
+
+@keyframes fall {
+    from {
+        top: -45px;
+    }
+    to {
+        top: 100vh;
+    }
+}
+
+.arrow-left {
+    position: fixed;
+    right: -45px;
+    left: auto;
+    top: 50vh;
+    animation: moveLeft 4s linear forwards;
+
+
+}
+
+@keyframes moveLeft {
+    from {
+        right: -45px;
+
+    }
+    to {
+        right: calc(100vw + 45px)
+    }
+}
+
+
+#touchControls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 20px auto;
+    padding: 10px;
+
+
+}
+
+#touchControls button {
+    font-size: 24px;
+    padding: 12px 20px;
+    min-width: 60px;
+    min-height: 50px;
+    border: none;
+    border-radius: 10px;
+    background: #ffffff;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+#touchControls button:active {
+    background: #bde7ff;
+    transform: scale(0.95);
+
+}
+
+#game {
+    position: relative;
+    width: 100%;
+    min-height: 45vh;
+
+}
+
+@media (max-width: 768px) {
+    #score, #time {
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    #touchControls button{
+        min-width: 65px;
+        min-height: 55px;
+        font-size: 26px
+    }
+
+    .elephant {
+        max-width: 20vw;
+        max-height: 20vw;
+        object-fit: contain;
+    }
+}
+
+
+#controls {
+  position: fixed;
+  left: 10px;
+  bottom: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  z-index: 1000;
+  margin: 0;
+  padding: 0;
+}
+
+.middle-controls {
+  display: flex;
+  gap: 6px;
+}
+
+#controls button {
+  box-sizing: border-box;
+  width: 55px;
+  height: 55px;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1;
+
+  color: #C8A951;
+  background: rgba(2, 9, 73, 0.92);
+  border: 2px solid #C8A951;
+  border-radius: 10px;
+
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+#controls button:hover {
+  background: #14054d;
+  color: #FFFDF5;
+}
+
+#controls button:active {
+  transform: scale(0.92);
+  background: #A88632;
+  color: #020949;
+}
+
+
+.game-over {
+  text-align: center;
+  padding-top: 80px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.game-over h1,
+.game-over h2 {
+  position: relative;
+  z-index: 2;
+  color: white;
+  text-shadow: 0 0 10px gold, 0 0 20px orange;
+}
+
+
+.sparkle {
+  position: fixed;
+  color: gold;
+  font-size: 24px;
+  pointer-events: none;
+  animation: sparkle 1.5s ease-out forwards;
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.3) rotate(90deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0) rotate(180deg);
+  }
+}
+
+
+@keyframes explode {
+  0% {
+    transform: scale(1);
+    opacity: 1
+
+  }
+
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.elephant.exploding {
+  animation: explode 0.7s ease-out forwards;
+  pointer-events: none;
+  filter: brightness(3) sepia(1) saturate(5);
+  transform-origin: center
+}
+
+.hannibal {
+  position:fixed;
+  height: auto;
+  width: 50px;
+
+}
+
+.hannibal.activate {
+  animation: expand 1.2s ease-in-out forwards;
+  pointer-events: none;
+  transform-origin:center
+}
+
+@keyframes expand {
+  0% {
+    transform: scale(1);
+    opacity: 1
+
+  }
+
+  100% {
+    transform: scale(8);
+    opacity: 0;
+  }
+}
+
+
+
+.scroll-figure {
+    width: 100%;
+    margin: 20px auto;
+}
+
+.scroll-image {
+    width: 50%;
+    max-width: 50%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin: 0 auto;
+}
+
+.scroll-figure figcaption {
+    margin-top: 10px;
+    text-align: center;
+    font-family: 'EB Garamond', serif;
+    font-size: 1.2rem;
+}
+
+.scroll-image:hover {
+    transform: scale(1.50)
+}
+
+.scroll-image2:hover {
+    transform: scale(3.00)
+}
+
+.scroll-image2 {
+    width: 50%;
+    max-width: 50%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin: 0 auto;
+}
+
+.space-after {
+    margin-bottom: 6em;
+}
+
+
+.scroll-image3 {
+    width: 25%;
+    max-width: 25%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin: 0;
+}
+
+.scroll-image3:hover {
+    transform: scale(4.00)
+}
+
+.scroll-figure2 figcaption {
+    margin-top: 10px;
+    text-align: left;
+    font-family: 'EB Garamond', serif;
+    font-size: 1.2rem;
+}
+
+.scroll-figure2 {
+    width: 100%;
+    margin: 20px auto;
+}
+
+.session-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 85vh;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+p {
+    font-family: 'EB Garamond', serif;
+    font-size: 1.2rem;
+    line-height: 1.7;
+}

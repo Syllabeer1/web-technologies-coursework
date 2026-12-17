@@ -1,0 +1,90 @@
+/**
+ * Responsive layout using flexbox with main and aside
+ */
+
+/* Basic page styling */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #444;
+    color: rgb(0, 0, 0);
+}
+
+/* Header styling */
+header {
+  background: #FDFBF7;
+  color: rgb(252, 252, 252);
+  text-align: left;
+  padding: 1rem;
+}
+
+/* Main content area */
+.container {
+  padding: 1rem;
+}
+
+/* Row layout using flexbox */
+.row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Block styling */
+.main, .aside {
+  background: #702f2f;
+  padding: 1rem;
+  text-align: left;
+  border-radius: 5px;
+}
+
+/* Background colors for blocks */
+.main  { background-color: #fffbf5; }
+.aside { background-color: #444}
+.aside.right { background-color: #444}
+
+/* 1 column: main takes full width */
+.cols-1 .main {
+  flex: 1 1 100%;
+}
+
+/* 2 columns: main 70%, aside 30% */
+.cols-2 .main {
+  flex: 1 1 70%;
+}
+.cols-2 .aside {
+  flex: 1 1 30%;
+}
+
+/* 3 columns: main 50%, each aside 25% */
+.cols-3 .main {
+  flex: 1 1 50%;
+}
+.cols-3 .aside {
+  flex: 1 1 25%;
+}
+
+/* Responsive: stack columns on small screens */
+@media (max-width: 700px) {
+  .cols-2 { flex-direction: column; }
+  .cols-2 .main  { order: 1; }
+  .cols-2 .aside { order: 2; }
+}
+
+@media (max-width: 800px) {
+  .cols-3 { flex-wrap: wrap; }
+  .cols-3 .aside.right { flex: 1 1 100%; }
+}
+
+@media (max-width: 800px) {
+@media (max-width: 800px) {
+    .cols-3 {
+        flex-direction: column; }
+    .cols-3 .main {
+        order: 1;  }
+    .cols-3 .aside.left {
+        order: 2; }
+    .cols-3 .aside.right {
+        order: 3;}
+}
+}

@@ -1,0 +1,188 @@
+/* =========================================
+   Responsive main / aside layouts
+   ========================================= */
+
+/* Container */
+
+.container {
+  padding: 1rem;
+}
+
+/* Rows */
+
+.row {
+  display: flex;
+  gap: var(--content-gap);
+
+  margin-bottom: 1rem;
+}
+
+/* Main and aside */
+
+.main,
+.aside {
+  padding: 1rem;
+
+  text-align: left;
+
+  border-radius: 5px;
+
+  border: 1px solid var(--color-border);
+}
+
+/* Default colors */
+
+.main {
+  background-color: var(--color-bg-light);
+}
+
+.aside,
+.aside.right {
+  background-color: var(--color-bg-cream);
+}
+
+/* One column */
+
+.cols-1 .main {
+  flex: 1 1 100%;
+}
+
+/* Two columns */
+
+.cols-2 .main {
+  flex: 1 1 70%;
+}
+
+.cols-2 .aside {
+  flex: 1 1 30%;
+}
+
+/* Three columns */
+
+.cols-3 .main {
+  flex: 1 1 50%;
+}
+
+.cols-3 .aside {
+  flex: 1 1 25%;
+}
+
+/* Two-column responsive layout */
+
+@media (max-width: 700px) {
+  .cols-2 {
+    flex-direction: column;
+  }
+
+  .cols-2 .main {
+    order: 1;
+  }
+
+  .cols-2 .aside {
+    order: 2;
+  }
+}
+
+/* Three-column responsive layout */
+
+@media (max-width: 800px) {
+  .cols-3 {
+    flex-direction: column;
+  }
+
+  .cols-3 .main {
+    order: 1;
+  }
+
+  .cols-3 .aside.left {
+    order: 2;
+  }
+
+  .cols-3 .aside.right {
+    order: 3;
+    flex: 1 1 100%;
+  }
+}
+
+/* =========================================
+   Generic columns
+   ========================================= */
+
+.row.color1 {
+  background-color: var(--color-bg-cream);
+}
+
+.row.cols1 .col {
+  flex: 1 1 100%;
+}
+
+.row.cols2 .col {
+  flex: 1 1 calc(50% - 1rem);
+}
+
+.row.cols3 .col {
+  flex: 1 1 33.333%;
+  display: flow-root
+}
+
+.col {
+  display: flow-root;
+
+  justify-content: center;
+  align-items: center;
+
+  min-height: 10rem;
+}
+
+/* Background image section */
+
+.background {
+  min-height: 40rem;
+
+  background-image: url("../img/Pilsnerbackground.webp");
+  background-size: 100% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.background2 {
+  min-height: 20rem;
+
+  background-image: url("../img/brew.webp");
+  background-size: 100% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.background3 {
+  min-height: 20rem;
+
+  background-image: url("../img/Pilsner.webp");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.background4 {
+  min-height: 20rem;
+
+  background-image: url("../img/plzenbrew.png");
+  background-size: 40% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+
+@media (max-width: 800px) {
+  .row.cols3 {
+    flex-direction: column;
+  }
+
+  .row.cols3 .col {
+    flex: 1 1 100%;
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+}

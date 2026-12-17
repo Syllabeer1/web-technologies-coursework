@@ -1,0 +1,55 @@
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: var(--content-gap);
+
+  background-color: var(--color-bg-dark);
+
+  padding: 1rem;
+}
+
+/* Main content */
+
+.main {
+  flex: 3;
+  background-color: var(--color-bg-cream);
+}
+
+/* Aside */
+
+.aside {
+  flex: 1;
+  background-color: var(--color-bg-cream);
+}
+
+.content {
+  align-self: flex-start;
+  padding: 1rem;
+}
+
+.row.rounded .col {
+  border-radius: 1rem;
+  
+}
+
+.col.color3 {
+  background-color: var(--color-bg-3colum);
+}
+
+.col.color1 {
+   background-color: var(--color-bg-3colum);
+
+}
+
+.copyright {
+  color: var(--color-text-light);
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.scroll .col {
+  min-width: 45%;
+}

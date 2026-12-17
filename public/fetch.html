@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/fetch.css">
+    <title>Fetch</title>
+    <meta name="description" content="Min webbsida i kursen webtec">
+</head>
+<body>
+    <header class="siteheader">
+    <div>
+        <a class="brand" href="me.html">
+            <img src="img/leaf.png" alt="Logotyp">
+            <span>Kursen webtec</span>
+        </a>
+    </div>
+    <nav id = "navmenu"> </nav>
+    </header>
+
+    <div class = "table-container">
+     <table>
+        <caption> Carbon table for Scandinavian countries </caption>
+        <thead>
+            <tr>
+                <th>Land</th>
+                <th>CO₂</th>
+                <th>CO₂ per capita</th>
+                <th>Befolkning</th>
+            </tr>
+        </thead>
+        <tbody id="myTableBody">
+
+        </tbody>
+
+    </table>
+    </div>
+
+    <select id="yearSelect">
+        <option value="" disabled selected>Välj ett år...</option>
+    </select>
+    
+
+
+    <script type="module" src="js/fetch.js"></script>
+    <script type="module" src="js/menu.js"></script>
+
+
+
+</body>
+</html>

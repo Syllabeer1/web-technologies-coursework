@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/duckhunt.css">
+    <title>Duckhunt| Kursen webtec</title>
+    <meta name="description" content="Min webbsida i kursen webtec">
+    <link rel="icon" href="img/duck.png">
+</head>
+
+<body class="game-page">
+
+
+    <header class="siteheader">
+    <div>
+        <a class="brand" href="me.html">
+            <img src="img/leaf.png" alt="Logotyp">
+            <span>Kursen webtec</span>
+        </a>
+    </div>
+
+    <nav id = "navmenu"> </nav>
+    </header>
+
+
+    <div class="menu"></div>
+
+    <img id="menuDuck" src="img/duck.png" alt="Anka">
+
+
+   <div id="content" class="content">
+        <h1>Settings för Duckhunt</h1>
+        <form id="myForm">
+
+        
+        <h2>Spelinfo</h2>
+
+        <p>Hej och välkomna till Duckhunt! I detta spel ska du skjuta ankor. Svårighetsgraden påverkar storleken på ankorna, men du får fler poäng om du lyckas träffa dem! Samtliga inställningar behöver fyllas i innan du kan börja spela. Happy hunting!</p>
+
+
+
+        <h2>Välj svårighetsgrad</h2>
+        <div class="radio-row">
+            <label>
+                <input type="radio" name="svarighet" value="1" required>
+                Lätt
+            </label>
+            <label>
+                <input type="radio" name="svarighet" value="2" required>
+                Medel
+            </label>
+               <label>
+                <input type="radio" name="svarighet" value="3" required>
+                Svår
+            </label>
+        </div>
+
+
+
+
+            <h2>Välj en bakgrundbild nedan till spelet:</h2>
+            <div class="menu">
+
+                
+                
+                <input type="radio" name="background" id="bild1" value="1" required>
+                <label for="bild1" class= "menu-item" style="background-image: url('https://raw.githubusercontent.com/bth-webtec/teacher/refs/heads/main/kmom06/backgrounds/1.jpg')">
+                    <span>Alternativ 1</span>
+                </label>
+
+                <input type="radio" name="background" id="bild2" value="2">
+                <label for="bild2" class= "menu-item" style="background-image: url('https://raw.githubusercontent.com/bth-webtec/teacher/refs/heads/main/kmom06/backgrounds/2.jpg')">
+                    <span>Alternativ 2</span>
+                </label>
+
+                <input type="radio" name="background" id="bild3" value="3">
+                <label for="bild3" class= "menu-item" style="background-image: url('https://raw.githubusercontent.com/bth-webtec/teacher/refs/heads/main/kmom06/backgrounds/3.jpg')">
+                    <span>Alternativ 3</span>
+                </label>
+
+                <input type="radio" name="background" id="bild4" value="4">
+                <label for="bild4" class= "menu-item" style="background-image: url('https://raw.githubusercontent.com/bth-webtec/teacher/refs/heads/main/kmom06/backgrounds/4.jpg')">
+                    <span>Alternativ 4</span>
+                </label>
+
+                 <input type="radio" name="background" id="bild5" value="5">
+                <label for="bild5" class= "menu-item" style="background-image: url('https://raw.githubusercontent.com/bth-webtec/teacher/refs/heads/main/kmom06/backgrounds/5.jpg')">
+                    <span>Alternativ 5</span>
+                </label>
+
+                <input type="radio" name="background" id="random" value="0">
+                <label for="random" class= "menu-item" style="background-image: url(img/random.png)">
+                    <span>Slumpmässig bakgrundsbild</span>
+                </label>
+
+            </div>
+            <div class="setting-group">
+
+                <h2>Hur länge vill du spela?</h2>
+
+                <div class="radio-row">
+
+                    <label>
+                    <input type="radio" name="speltid" value="10" required>
+                    10 sekunder
+                    </label>
+
+                    <label>
+                    <input type="radio" name="speltid" value="20">
+                    20 sekunder
+                    </label>
+
+                     <label>
+                    <input type="radio" name="speltid" value="30">
+                    30 sekunder
+                    </label>
+
+                </div>
+                    
+                <h2>Hur snabbt ska ankorna flytta sig?</h2>
+
+                  <div class="radio-row">
+
+                    <label>
+                    <input type="radio" name="hastighet" value="1" required>
+                    1 sekund
+                    </label>
+
+                    <label>
+                    <input type="radio" name="hastighet" value="2">
+                    2 sekunder
+                    </label>
+
+                     <label>
+                    <input type="radio" name="hastighet" value="3">
+                    3 sekunder
+                    </label>
+
+                </div>
+
+
+
+
+            </div>
+            
+            <div class="button-container">
+
+            <input type="reset" value="Rensa spelval">
+
+            <button type="button" id="startaSpel">Starta spelet</button>
+
+        
+
+        </div>
+    </form>
+</div>
+
+
+<script>
+
+</script>
+
+
+
+
+<script type="module" src="js/duckhunt.js"></script>
+<script type="module" src="js/menu.js"></script>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+@import url("onepagevariables.css");
+@import url("onepagenormalize.css");
+
+@import url("onepageheader.css");
+@import url("onepagefooter.css");
+@import url("onepagewrap.css");
+@import url("onepagefigure.css");
+@import url("onepagearticle.css");
+
+@import url("onepageresponsive-design.css");
+@import url("onepageresponsive-3cols.css");
+@import url("onepageresponsive-navbar.css");

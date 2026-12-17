@@ -1,0 +1,68 @@
+@import url("normalize.css");
+@import url("header.css");
+@import url("footer.css");
+@import url("wrap.css");
+@import url("figure.css");
+@import url("article.css");
+@import url("responsive-design.css");
+@import url("responsive-3cols.css");
+@import url("responsive-navbar.css");
+
+.table-container {
+    width: 90%;
+    margin: 20px auto;
+    overflow-x: auto;
+    border: 1px solid #8b3a3a;
+    border-radius: 8px;
+}
+
+caption {
+    background-color: #1f6f46;
+    color: white;
+}
+
+select {
+    width: 4%;
+    margin: 20px auto;
+    border-radius: 5px;
+    border: 2px solid #8b3a3a;
+    display: block;
+}
+
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #8b3a3a;
+  padding: 8px;
+  color: white
+}
+
+tr:nth-child(even){background-color: #333333;}
+
+tr:nth-child(odd){background-color: #262626;}
+
+tr:hover {background-color: #4a4a4a;}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #3a3a3a;
+  color: white;
+}
+
+.winner {
+    background-color: gold;
+    animation: blink 1s infinite;
+    color: black;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.5;
+    }
+}

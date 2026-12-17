@@ -1,0 +1,47 @@
+/* Header styling */
+header {
+  background: #333;
+  color: rgb(2, 0, 0);
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Main content area */
+main {
+  padding: 1rem;
+}
+
+/* Row layout using flexbox */
+.row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+ 
+}
+
+@media (max-width: 800px) {
+  .row.cols-3 { flex-wrap: wrap; }
+}
+
+@media (max-width: 800px) {
+  .cols-3 .card { flex: 1 1 100%; }
+}
+
+/* Column layouts: 1, 2, and 3 columns */
+.cols-1 .card { flex: 1; }
+.cols-2 .card { flex: 1 1 45%; }
+.cols-3 .card { flex: 1 1 30%; }
+
+/* Card styling */
+.card {
+  background: #eee;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* Background colors for rows */
+.cols-1 .card { background-color: #702222; } /* Maroon */
+.cols-2 .card { background-color: #00060a; } /* Black */
+.cols-3 .card { background-color: #ffffff; } /* White */
+
